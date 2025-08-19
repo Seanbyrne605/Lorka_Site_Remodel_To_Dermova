@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="#cbb691">
+
+
+  <!-- Brand Name -->
+  <text x="50%" y="230" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48"
+        fill="black" letter-spacing="6">
+    DERMOVA
+  </text>
+
+  <!-- Subtext -->
+  <text x="50%" y="280" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        fill="black">
+    Aesthetics Studio
+  </text>
+
+  <!-- Tagline -->
+  <text x="50%" y="380" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="40"
+        fill="black" letter-spacing="6">
+    REFINE
+  </text>
+  <text x="50%" y="440" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="40"
+        fill="black" letter-spacing="6">
+    YOUR
+  </text>
+  <text x="50%" y="500" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="40"
+        fill="black" letter-spacing="6">
+    REFLECTION
+  </text>
+
+</svg>

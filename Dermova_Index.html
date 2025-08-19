@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  	<meta charset="utf-8" />
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self' https://*.fresha.com https://*.amazonaws.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.fresha.com https://*.amazonaws.com; style-src 'self' 'unsafe-inline' https://*.fresha.com; img-src 'self' data: https://*.fresha.com https://*.amazonaws.com; frame-src 'self' https://*.fresha.com https://www.fresha.com; connect-src 'self' https://*.fresha.com https://*.amazonaws.com;">
+	<script type="text/javascript">
+		var _iub = _iub || [];
+		_iub.csConfiguration = {"siteId":3801845,"cookiePolicyId":18393567,"lang":"en-GB","storage":{"useSiteId":true}};
+		</script>
+		<script type="text/javascript" src="https://cs.iubenda.com/autoblocking/3801845.js"></script>
+		<script type="text/javascript" src="//cdn.iubenda.com/cs/gpp/stable/stub.js"></script>
+		<script type="text/javascript" src="//cdn.iubenda.com/cs/stable/iubenda_cs.js" charset="UTF-8" async></script>
+	<link rel="icon" href="https://lirp.cdn-website.com/87a49eaf/dms3rep/multi/opt/lorka+logo-126w.png" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="theme-color" content="#000000" />
+	<meta name="description" content="Web site created using create-react-app" />
+	<link rel="apple-touch-icon" href="https://lirp.cdn-website.com/87a49eaf/dms3rep/multi/opt/lorka+logo-126w.png" />
+
+	<link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+  <title>Dermova - Where Skin Awakens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(200deg, #000 5%, #111 90%);
+      color: #b69864;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 1rem 0 2rem;
+      color: #d1bfa2; /* lighter accent for readability */
+    }
+
+    .btn {
+      padding: 0.75rem 2rem;
+      border: 1px solid #b69864;
+      background: transparent;
+      color: #b69864;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #b69864;
+      color: #000;
+    }
+
+
+/* Founder Section - Card Style */
+.founder {
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 6rem 1.5rem;
+  min-height: 400px;
+}
+
+#squiggle {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 120px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.founder-card {
+  position: relative;
+  z-index: 1; /* Ensure card is above the squiggle */
+  background: #fff;
+  color: #333;
+  max-width: 700px;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.3);
+  text-align: center;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.founder-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #b69864; /* Gold accent */
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.founder-card p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.founder-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 4px solid #b69864;
+}
+
+
+    @media (max-width: 700px) {
+     .about {
+    flex-direction: column;
+    text-align: center;
+  }
+  .aboutImage img {
+    margin-bottom: 2rem;
+  }
+    }
+
+    .aboutImage img {
+      width: 80%;
+      height: 30%;
+      display: block;
+      transition: transform 0.3s; 
+    }
+
+
+
+    .fade-in 
+    {
+      opacity: 0;
+      animation: fadeIn 2s ease-in forwards;
+      filter: drop-shadow(0 4px 16px #b69864);
+    }
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1.5rem;
+      background: #000;
+      border-bottom: 1px solid rgba(182, 152, 100, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #b69864;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Price List Section */
+    .price-list {
+      background: transparent;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    .price-list h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      color: #b69864;
+      margin-bottom: 2rem;
+    }
+
+    .price-list .category {
+      margin-bottom: 3rem;
+    }
+
+    .price-list h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #d1bfa2;
+    }
+
+    .price-list ul {
+      list-style: none;
+      padding: 0;
+      color: #fff;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .price-list ul li {
+      margin-bottom: 0.5rem;
+    }
+
+    #whatweoffer.section-header {
+  text-align: center;
+  color: #b69864;
+  font-size: 2.5rem;
+  margin: 3rem 0 2rem 0;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+
+#Offer {
+  padding: 4rem 2rem;
+  background: transparent;
+  position: relative;
+}
+
+.carousel-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+#offerImgContainter {
+  display: flex;
+  transition: transform 0.5s ease;
+  gap: 2rem;
+  padding: 0 1rem;
+}
+
+.category {
+  background: #111;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #b69864;
+  height: 100%;
+  flex: 0 0 calc((100% - 4rem) / 3);
+  min-width: calc((100% - 4rem) / 3);
+  color: #b69864;
+  margin-top: 5%;
+}
+
+.category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.category h3 {
+  color: #b69864;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  position: relative;
+  padding-bottom: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.category h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 3px;
+  background-color: #b69864;
+}
+
+.category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.category li {
+  color: #d1bfa2;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(182, 152, 100, 0.1);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.category li:last-child {
+  border-bottom: none;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #b69864;
+  color: #111;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.carousel-button:hover {
+  background: #d1bfa2;
+  color: #000;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-button.prev {
+  left: 10px;
+}
+
+.carousel-button.next {
+  right: 10px;
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.carousel-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 2%;
+}
+
+.carousel-indicator.active {
+  background: #b69864;
+  transform: scale(1.2);
+}
+
+.carousel-indicator:hover {
+  background: #b69864;
+  transform: scale(1.8);
+}
+
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .btn {
+        padding: 0.5rem 1.5rem;
+        font-size: 0.9rem;
+      }
+
+      .founder-card {
+        padding: 2rem 1rem;
+      }
+
+      .founder-card h2 {
+        font-size: 1.5rem;
+      }
+
+      .founder-card p {
+        font-size: 0.9rem;
+      }
+
+      .price-list h2 {
+        font-size: 2rem;
+      }
+
+      .price-list h3 {
+        font-size: 1.5rem;
+      }
+
+      .price-list ul li {
+        font-size: 0.9rem;
+      }
+
+      .carousel-button {
+        font-size: 1.5rem;
+        padding: 0.3rem;
+      }
+    }
+
+    @media screen and (max-width: 1024px) {
+  #offerImgContainter {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #Offer {
+    padding: 2rem 1rem;
+  }
+  #offerImgContainter {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .category {
+    flex: 0 0 100%;
+    min-width: 100%;
+    padding: 1.5rem;
+  }
+  .category h3 {
+    font-size: 1.5rem;
+  }
+  .category li {
+    font-size: 0.95rem;
+  }
+  .carousel-button {
+    display: none;
+  }
+}
+
+
+#squiggle {
+			position: absolute;
+			left: 0;
+			bottom: 0;
+			width: 100%;
+			height: 60px; /* Adjust as needed */
+			pointer-events: none;
+			z-index: 0;
+			animation: wave 2s infinite alternate;
+		}
+
+    
+		@keyframes wave {
+			0% {
+				transform: translateY(0);
+			}
+			100% {
+				transform: translateY(20px);
+			}
+		}
+
+
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#founder">Founder</a>
+    <a style="display: none;" href="#services">Services</a>
+    <a href="#prices">Prices</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1 class="fade-in">DERMOVA</h1>
+    <p>Where Skin Awakens</p>
+    <button class="btn" >Call Us</button>
+  </section>
+
+  
+  <section class="founder" id="founder">
+  <svg
+    id="squiggle"
+    viewBox="0 0 1000 120"
+    xmlns="http://www.w3.org/2000/svg"
+    preserveAspectRatio="none"
+  >
+    <path
+      fill="none"
+      stroke="#b69864"
+      stroke-width="9"
+      d="M0,60 
+         Q125,0 250,60 
+         T500,60 
+         T750,60 
+         T1000,60"
+    />
+  </svg>
+  <div class="founder-card">
+    <img src="assets/Lorraine_carosel_pic.png" alt="Founder Photo" class="founder-pic">
+    <h2>Our Founder</h2>
+    <p>
+      Lorraine founded dermova with apassion for aesthetics and a commitment to care, trust, and innovation. 
+      With years of experience in advanced skincare treatments, our founder ensures every client feels 
+      confident, comfortable, and radiant. Dermova is more than a clinic – it’s a place where your skin’s 
+      natural beauty is awakened.
+    </p>
+  </div>
+</section>
+
+  <section class="price-list" id="prices">
+    <h2 id="whatweoffer" class="section-header">Price List</h2>
+    <div id="Offer">
+      <div class="carousel-container">
+        <button class="carousel-button prev" onclick="moveCarousel(-1)">❮</button>
+        <button class="carousel-button next" onclick="moveCarousel(1)">❯</button>
+        <div id="offerImgContainter">
+          <div class="category fade-in-image">
+            <h3>Makeup</h3>
+            <ul>
+              <li>Basic Makeup: 45 mins - €45</li>
+              <li>Makeup with Strip Lashes: 1 hour - €50</li>
+              <li>Makeup with Individual Lashes: 1 hour - €50</li>
+              <li>Bridal Makeup: From €200</li>
+              <li>Occasional Makeup: 1.5 hours - €60</li>
+              <li>1-2-1 Lesson: 1 hour - €60</li>
+              <li>Strip/Individual Lash Application: 15 mins - €10</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Brow</h3>
+            <ul>
+              <li>Tint: 15 mins - €15</li>
+              <li>Wax: 20 mins - €12.50</li>
+              <li>Hybrid Tint and Shape: 40 mins - €28</li>
+              <li>Lamination: 30 mins - €40</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Lash</h3>
+            <ul>
+              <li>Lash Lift: 30 mins - €40</li>
+              <li>Lamination and Lash Lift Combo: 45 mins - €70</li>
+              <li>Lash Tint: 20 mins - €15</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Waxing</h3>
+            <ul>
+              <li>Lip Wax: 15 mins - €15</li>
+              <li>Chin Wax: 15 mins - €15</li>
+              <li>Sides of the Face: 15 mins - €15</li>
+              <li>Facial Waxing Combo: 35 mins - €45</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Courses</h3>
+            <ul>
+              <li>Hybrid Wax and Tint Course Accredited: 4 hours - €495</li>
+              <li>Brow Lamination Accredited: 3 hours - €300</li>
+              <li>Lash Lift Course Accredited: 3 hours - €300</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Aesthetics</h3>
+            <ul>
+              <li>Microneedling: 1 hour - €140</li>
+              <li>H20 Glow Facial: 1 hour - €99</li>
+              <li>Express facial Massage: 30 mins - €50</li>
+              <li>Lumi pro skin booster - €150</li>
+              <li>Polynucleotide - €200</li>
+              <li>B12 Injection - €30</li>
+              <li>Lumi pro eyes - €120</li>
+              <li>Lumi Pro Lip booster - €99</li>
+              <li>Model service 1ml lip filler - €89</li>
+              <li>Piercings from €45</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>Fat Dissolvers</h3>
+            <ul>
+              <li>Lemon bottle chin and under arms - €280</li>
+              <li>Lemon bottle inner thighs - €160</li>
+              <li>Lemon bottle lower back fat - €150</li>
+              <li>Lemon bottle over bra fat - €150</li>
+              <li>Lemon bottle under arms - €160</li>
+              <li>Lemon bottle chin - €150</li>
+            </ul>
+          </div>
+          <div class="category fade-in-image">
+            <h3>EMS/Ultrasonic Sculpting</h3>
+            <ul>
+              <li>Ems zero body sculpting and caviation (1 session) - €50</li>
+              <li>Ems zero body sculpting and caviation (4 sessions) - €250</li>
+              <li>Ems zero body sculpting package (6 sessions) - €250</li>
+              <li>Ultrasonic caviation treatment - €60 (Body)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="carousel-indicators"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section fade-in-image">
+  <div class="contact-info">
+    <h3>
+      <a href="tel:0896009228">Phone: 086 229 0859</a>
+      
+    </h3>
+    <h3>
+      <a href="mailto:dermovaaesthetics@gmail.com">
+        Email: dermovaaesthetics@gmail.com
+      </a>
+    </h3>
+    <h3>
+      <a href="https://www.google.com/maps/search/Unit+3b,+Eaton+House,+Main+St,+Rathcoole,+Co.+Dublin,+D24+Y967/@53.2809694,-6.4733454,17z/data=!3m1!4b1?entry=ttu" target="_blank">
+        Location: Unit 3b, Eaton House, Main St, Rathcoole, Co. Dublin, D24 Y967
+      </a>
+    </h3>
+    <div class="socials">
+      <a href="https://www.facebook.com/Lorkabeautytraining" target="_blank">
+        <img src="assets/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://www.instagram.com/lorkamakeupbeauty/" target="_blank">
+        <img src="assets/instagram.png" alt="Instagram" />
+      </a>
+      <a href="#">
+        <img src="assets/x.png" alt="X" />
+      </a>
+    </div>
+    <div class="downloads">
+      <a href="assets/Lorka Malpractice doc.docx" download>Download Our Mal-Practice procedures</a>
+      <a href="assets/Lorka learners complaints procedure.docx" download>Download Our Learners Complaints procedures</a>
+      <a href="assets/Lorka Learners appeals.docx" download>Download Our Learner Appeals</a>
+      <a href="https://www.iubenda.com/privacy-policy/18393567" class="Policies" title="Privacy Policy" target="_blank">Privacy Policy</a>
+      <a href="https://www.iubenda.com/privacy-policy/18393567/cookie-policy" class="Policies" title="Cookie Policy" target="_blank">Cookie Policy</a>
+    </div>
+  </div>
+  <div class="opening-hours">
+    <h2>Opening Hours:</h2>
+    <p>
+      Monday + Sunday - Closed<br><br>
+      Tuesday 9 a.m.–4 p.m.<br><br>
+      Wednesday 9 a.m.–4 p.m.<br><br>
+      Thursday 9 a.m.–4 p.m.<br><br>
+      Friday 9 a.m.–7 p.m.<br><br>
+      Saturday 9 a.m.–5 p.m.
+    </p>
+  </div>
+</section>
+
+<style>
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  background: #b69864;
+  color: #111;
+  padding-bottom: 2%;
+  gap: 3rem;
+  margin: 4rem auto 0 auto;
+ 
+}
+
+.contact-info {
+  margin-top: 2%;
+  flex: 1 1 350px;
+  min-width: 320px;
+  max-width: 500px;
+}
+
+.contact-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1.2rem;
+  color: #111;
+  font-weight: 600;
+}
+
+.contact-info a {
+  color: #111;
+  text-decoration: none;
+  transition: color 0.2s;
+  word-break: break-all;
+}
+
+.contact-info a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.socials {
+  display: flex;
+  gap: 1.2rem;
+  margin: 1.5rem 0;
+}
+
+.socials img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 4px;
+  transition: box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.socials img:hover {
+  box-shadow: 0 4px 16px #b69864;
+  background: #f5e7c6;
+}
+
+.downloads {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-top: 1.5rem;
+}
+
+.downloads a {
+  color: #111;
+  background: rgba(255,255,255,0.18);
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.downloads a:hover {
+  background: #fff;
+  color: #b69864;
+}
+
+.opening-hours {
+  margin-top: 3%;
+  margin-left: 20%;
+  flex: 1 1 250px;
+  min-width: 220px;
+  max-width: 350px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  color: #111;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.opening-hours h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+  color: #111;
+  font-weight: 700;
+}
+
+.opening-hours p {
+  color: #111;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .contact-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 2rem 1rem;
+    gap: 2rem;
+  }
+  .contact-info, .opening-hours {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .opening-hours
+  {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+</style>
+  <!-- Cookie Consent Banner -->
+<div class="cookie-consent-banner">
+  <div class="cookie-text">
+    We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.
+    For more information, please see our
+    <a href="https://www.iubenda.com/privacy-policy/18393567" style="color: white; text-decoration: underline;">Privacy Policy</a>
+    and
+    <a href="https://www.iubenda.com/privacy-policy/18393567/cookie-policy" style="color: white; text-decoration: underline;">Cookie Policy</a>.
+  </div>
+  <div class="cookie-buttons">
+    <button class="cookie-btn accept-cookies">Accept All Cookies</button>
+    <button class="cookie-btn decline-cookies">Decline</button>
+  </div>
+</div>
+
+<style>
+.cookie-consent-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(182, 152, 100, 0.97); /* Gold background */
+  color: #111;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 9999;
+  transform: translateY(100%);
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cookie-consent-banner.show {
+  transform: translateY(0);
+}
+
+.cookie-text {
+  flex: 1;
+  padding-right: 2rem;
+  font-size: 1rem;
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.cookie-btn {
+  padding: 0.5rem 1rem;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff;
+  color: #b69864;
+}
+
+.cookie-btn.accept-cookies:hover {
+  background: #f5e7c6;
+  color: #b69864;
+}
+
+.cookie-btn.decline-cookies {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.cookie-btn.decline-cookies:hover {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .cookie-consent-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+  .cookie-text {
+    padding-right: 0;
+    padding-bottom: 1rem;
+  }
+  .cookie-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+}
+</style>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  const carousel = document.getElementById('offerImgContainter');
+  const cards = Array.from(carousel.children);
+  const cardCount = cards.length;
+  let currentIndex = 0;
+
+  // Create indicators
+  const indicators = document.querySelector('.carousel-indicators');
+  for (let i = 0; i < cardCount - 2; i++) {
+    const indicator = document.createElement('div');
+    indicator.className = `carousel-indicator${i === 0 ? ' active' : ''}`;
+    indicator.onclick = () => goToPage(i);
+    indicators.appendChild(indicator);
+  }
+
+  function updateCarousel() {
+    const offset = -currentIndex * (100 / 3);
+    carousel.style.transform = `translateX(${offset}%)`;
+
+    // Update indicators
+    const indicators = document.querySelectorAll('.carousel-indicator');
+    indicators.forEach((indicator, index) => {
+      indicator.classList.toggle('active', index === currentIndex);
+    });
+  }
+
+  window.moveCarousel = function(direction) {
+    const newIndex = currentIndex + direction;
+    if (newIndex >= 0 && newIndex <= cardCount - 3) {
+      currentIndex = newIndex;
+      updateCarousel();
+    }
+  }
+
+  window.goToPage = function(page) {
+    if (page >= 0 && page <= cardCount - 3) {
+      currentIndex = page;
+      updateCarousel();
+    }
+  }
+
+  // Touch events for mobile
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  carousel.addEventListener('touchstart', e => {
+    touchStartX = e.changedTouches[0].screenX;
+  });
+
+  carousel.addEventListener('touchend', e => {
+    touchEndX = e.changedTouches[0].screenX;
+    const diff = touchStartX - touchEndX;
+
+    if (Math.abs(diff) > 50) {
+      if (diff > 0) {
+        moveCarousel(1);
+      } else {
+        moveCarousel(-1);
+      }
+    }
+  });
+
+  // Initial setup
+  updateCarousel();
+
+
+  	const cookieBanner = document.querySelector('.cookie-consent-banner');
+		const acceptBtn = document.querySelector('.accept-cookies');
+		const declineBtn = document.querySelector('.decline-cookies');
+
+		// Show banner if consent hasn't been given
+		if (!localStorage.getItem('cookieConsent')) {
+			setTimeout(() => {
+				cookieBanner.classList.add('show');
+			}, 1000);
+		}
+
+		acceptBtn.addEventListener('click', () => {
+			localStorage.setItem('cookieConsent', 'accepted');
+			cookieBanner.classList.remove('show');
+			
+			// Initialize iubenda cookie solution
+			var _iub = _iub || [];
+			_iub.csConfiguration = {
+				"askConsentAtCookiePolicyUpdate": true,
+				"enableCMP": true,
+				"googleAdditionalConsentMode": true,
+				"whitelabel": false,
+				"lang": "en",
+				"siteId": 3801845,
+				"cookiePolicyId": 18393567,
+				"banner": {
+					"acceptButtonDisplay": true,
+					"customizeButtonDisplay": true,
+					"position": "float-bottom-center",
+					"rejectButtonDisplay": true
+				}
+			};
+		});
+
+		declineBtn.addEventListener('click', () => {
+			localStorage.setItem('cookieConsent', 'declined');
+			cookieBanner.classList.remove('show');
+		});
+});
+</script>
+</body>
+</html>

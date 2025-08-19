@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="none"/>
+
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#b69864" flood-opacity="1"/>
+    </filter>
+  </defs>
+  
+  <!-- Stylized DV stroke -->
+  <path d="
+    M 220 105
+    L 220 580
+    C 220 580 560 570 560 370
+    C 560 120 220 120 200 120
+    M 558 365
+    L 660 620
+    L 920 90
+  " 
+    fill="none"
+    stroke="#b69864"
+    stroke-width="35"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"/>
+</svg>
+
